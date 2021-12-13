@@ -28,6 +28,7 @@ Papers in progress:
 ### Footprint and multi-wavelength coverage
 
 FAST footprint (3 drift scans):
+
 <img src="https://github.com/FEASTS/space/blob/main/image/Coma.png" width="50%">
 
 ### Status of data and science projects
