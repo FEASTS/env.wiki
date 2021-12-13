@@ -1,4 +1,4 @@
-We take advantage of the fast survey speed and high sensitivity of FAST <https://fast.bao.ac.cn>, and target prominent dense environments in the Local Volume. The project currently observed the NGC 4636 group and part of the Coma cluster.
+We take advantage of the fast survey speed and high sensitivity of [FAST](https://fast.bao.ac.cn), and target prominent dense environments in the Local Volume. The project currently observed the NGC 4636 group and part of the Coma cluster.
 
 * NGC4636 group
 > in synergy with ASKAP.
