@@ -1,6 +1,8 @@
-**FEASTS** (FAST Extended-Atlas-of-Selected-Targets Survey) is a long term effort to systematically map the galactic systems in the Local Volume universe in HI. This program, FEASTS-env studies the evolution of galaxies in dense nearby environments including massive clusters and intermediate sized groups. Its sister program [FEASTS-LVgal](https://github.com/FEASTS/LVgal/wiki) studies the ISM, CGM and IGM of Local Volume grand galaxies 
+**FEASTS** ([FAST](https://fast.bao.ac.cn) Extended-Atlas-of-Selected-Targets Survey) is a long term effort to systematically map the galactic systems in the Local Volume universe in HI. It takes advantage of the high sensitivity and low side-lobe of FAST (Five-hundred-meter Aperture Spherical radio Telescope) in China, and aims to map the extended and low-surface density HI, which is typically missed in interferometric observations.
 
-We take advantage of the fast survey speed and high sensitivity of [FAST](https://fast.bao.ac.cn), and target prominent dense environments in the Local Volume. The project currently observed the NGC 4636 group and part of the Coma cluster.
+This program, **FEASTS-env** studies the evolution of galaxies in dense nearby environments including massive clusters and intermediate sized groups. Its sister program [FEASTS-LVgal](https://github.com/FEASTS/LVgal/wiki) studies the ISM, CGM and IGM of Local Volume grand galaxies 
+
+**FEASTS-env** targets prominent dense environments in the Local Volume, and has currently observed the NGC 4636 group and part of the Coma cluster.
 
 ## NGC4636 group
 
