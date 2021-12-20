@@ -19,7 +19,7 @@ The ASKAP and FAST (2 drift scans) HI moment-0 images:
 
 <img src="https://github.com/FEASTS/space/blob/main/image/NGC4636_ASKAP_FAST.png" width="50%">
 
-### Status of data and science projects.
+### Status:
  Fully reduced. Internally released; happy to share upon request. Data paper writing in progress, data (cube, moment maps, spectra, catalog) to be public released after paper accepted.
 
 Papers in progress:
@@ -35,6 +35,6 @@ FAST footprint (3 drift scans):
 
 <img src="https://github.com/FEASTS/space/blob/main/image/Coma.png" width="50%">
 
-### Status of data and science projects
+### Status:
 
 Data taken. Reduction in progress.
