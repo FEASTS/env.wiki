@@ -4,7 +4,7 @@ Jing Wang (jwang_astro@pku.edu.cn)
 
 ### Observation and data reduction team: 
 
-* Lister Staveley-Smith
+* Lister Staveley-Smith (ICRAR)
 * Dong Yang (KIAA)
 * Pei Zuo (KIAA)
 
