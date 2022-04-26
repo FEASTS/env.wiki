@@ -25,5 +25,6 @@ Jing Wang (jwang_astro@pku.edu.cn)
 * Tobias Westmeier (ICRAR)
 * Ivy Wong (CSIRO)
 * Ming Zhu (NAOC)
+* Hu Zou (NAOC)
 
 
