@@ -19,12 +19,9 @@ The ASKAP and FAST (2 drift scans) HI moment-0 images:
 
 <img src="https://github.com/FEASTS/space/blob/main/image/NGC4636_ASKAP_FAST.png" width="50%">
 
-### Status
- Fully reduced. Internally released; happy to share upon request. Data paper writing in progress, data (cube, moment maps, spectra, catalog) to be public released after paper accepted.
-
 Papers in progress:
-* The FAST observation of the NGC 4636 group (Zuo, Yang, Wang, Staveley-Smith + in prep)
-* The effects of tidal interaction and ram pressure stripping on galactic HI in the NGC 4636 group (Lin, Wang + in prep)
+* The FAST observation of the NGC 4636 group ([Zuo et al. 2022](https://ui.adsabs.harvard.edu/abs/2022RAA....22i5016Z/abstract) )
+* The effects of tidal interaction and ram pressure stripping on galactic HI in the NGC 4636 group ([Lin et al. 2023](https://ui.adsabs.harvard.edu/abs/2023ApJ...956..148L/abstract))
 
 
 ## Coma
