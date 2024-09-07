@@ -1,6 +1,7 @@
 ### PI: 
 
 Jing Wang (jwang_astro@pku.edu.cn)
+Xuchen Lin
 
 ### Observation and data reduction team: 
 
