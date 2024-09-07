@@ -37,3 +37,7 @@ FAST footprint (3 drift scans):
 * Data was taken again in summer of 2024 (50 hours). Data reduction in progress.
 * Data was taken in 2019 (30 hours) before the major FAST upgrading to shielding internal RFI from compressor. So the data has a lot of RFI. 
 
+## NGC4527 group
+
+### Status
+This group has been allocated 15 hours in 2024, as an expansion of the NGC4636 group study. The observation will be carried out later.
